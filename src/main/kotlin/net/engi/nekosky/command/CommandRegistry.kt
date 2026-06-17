@@ -1,6 +1,7 @@
-package net.engi.nekosky
+package net.engi.nekosky.command
 
 import com.github.stivais.commodore.Commodore
+import net.engi.nekosky.command.impl.nekoskyCommand
 import net.fabricmc.fabric.api.client.command.v2.ClientCommandRegistrationCallback
 
 object CommandRegistry {

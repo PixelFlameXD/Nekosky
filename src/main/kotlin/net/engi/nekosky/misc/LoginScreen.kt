@@ -1,18 +1,17 @@
-package net.engi.nekosky
+package net.engi.nekosky.misc
 
-import net.engi.nekosky.utils.SessionUtils
+import net.engi.nekosky.Nekosky
 import net.engi.nekosky.utils.APIUtils
-
+import net.engi.nekosky.utils.SessionUtils
 import net.minecraft.client.gui.GuiGraphicsExtractor
+import net.minecraft.client.gui.components.Button
+import net.minecraft.client.gui.components.EditBox
 import net.minecraft.client.gui.screens.Screen
 import net.minecraft.client.gui.screens.TitleScreen
 import net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen
-import net.minecraft.client.gui.components.Button
-import net.minecraft.client.gui.components.EditBox
 import net.minecraft.client.input.CharacterEvent
 import net.minecraft.client.input.KeyEvent
 import net.minecraft.network.chat.Component
-
 import java.io.IOException
 
 class LoginScreen : Screen(Component.literal("")) {
